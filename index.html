@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="ivory">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BookNest — Curated Literary Sanctuary &amp; Rare Editions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <div class="announcement-bar">
+    <span>Complimentary archival gift wrapping &amp; express shipping over $75 · Use code <strong>BOOKNEST15</strong> for 15% off your first curation</span>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="BookNest Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M6 9.5C6 7.567 7.567 6 9.5 6H17V30H9.5C7.567 30 6 28.433 6 26.5V9.5Z" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M30 9.5C30 7.567 28.433 6 26.5 6H19V30H26.5C28.433 30 30 28.433 30 26.5V9.5Z" stroke="currentColor" stroke-width="1.6"/>
+            <circle cx="18" cy="14" r="3" fill="currentColor" opacity="0.85"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">BookNest</span>
+          <span class="brand-tag">Est. 2026 · Literary Salon</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#curations" class="nav-link">Curations</a>
+        <a href="#spotlight" class="nav-link">Spotlight</a>
+        <a href="#atelier" class="nav-link">The Atelier</a>
+        <a href="#dispatch" class="nav-link">Dispatch</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="searchFocusBtn" aria-label="Search books" title="Search catalog (/)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.5-3.5" />
+          </svg>
+        </button>
+
+        <button class="icon-btn" id="themeToggleBtn" aria-label="Toggle theme" title="Switch Ivory / Midnight Library">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41" />
+          </svg>
+        </button>
+
+        <button class="icon-btn badge-btn" id="wishlistOpenBtn" aria-label="Open saved books">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+          </svg>
+          <span class="action-badge" id="wishlistCount" data-empty="true">0</span>
+        </button>
+
+        <button class="cart-pill-btn" id="cartOpenBtn" aria-label="Open reading bag">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+            <path d="M3 6h18" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <span>Bag</span>
+          <span class="cart-count-pill" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            Winter Folio · Curated Collection
+          </div>
+          <h1 class="hero-title">
+            Where Quiet Stories Find Their <em>Timeless</em> Shelf.
+          </h1>
+          <p class="hero-subtitle">
+            Discover clothbound collector editions, contemporary literary fiction, and architectural monographs hand-selected for discerning readers.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#curations" class="btn btn-primary">
+              <span>Explore Curations</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#spotlight" class="btn btn-ghost">Book of the Month</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-num">12,400+</span>
+              <span class="stat-label">Curated Volumes</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num">48 hr</span>
+              <span class="stat-label">Archival Dispatch</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num">4.9 ★</span>
+              <span class="stat-label">Reader Rating</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" data-delay="150">
+          <div class="hero-pedestal">
+            <div class="pedestal-ring"></div>
+            <div class="hero-books-stage" id="heroBooksStage"></div>
+            <div class="hero-floating-card">
+              <span class="floating-label">Now Trending</span>
+              <strong id="heroTrendingTitle">Harry Potter and the Philosopher's Stone</strong>
+              <span class="floating-meta" id="heroTrendingMeta">Hardcover · ★ 4.9</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog-section" id="curations">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker">The Library</span>
+            <h2 class="section-title">Curated Volumes</h2>
+          </div>
+          <p class="section-desc">
+            Filter by literary mood, explore rare foil editions, or search across our winter salon.
+          </p>
+        </div>
+
+        <div class="catalog-toolbar reveal">
+          <div class="collection-tabs" id="collectionTabs" role="tablist" aria-label="Book collections"></div>
+
+          <div class="toolbar-controls">
+            <div class="search-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                <circle cx="11" cy="11" r="7" />
+                <path d="m20 20-3.5-3.5" stroke-linecap="round" />
+              </svg>
+              <input
+                type="search"
+                id="searchInput"
+                placeholder="Search title, author, or theme..."
+                aria-label="Search books"
+              />
+            </div>
+
+            <select id="sortSelect" class="sort-select" aria-label="Sort books">
+              <option value="featured">Sort: Curated</option>
+              <option value="rating">Highest Rated</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="category-pills reveal" id="categoryPills"></div>
+
+        <div class="results-meta" id="resultsMeta">
+          <span id="resultsCount">Showing 12 of 50 volumes</span>
+          <button class="reset-filters-btn" id="resetFiltersBtn" hidden>Clear filters</button>
+        </div>
+
+        <div class="book-grid" id="bookGrid"></div>
+
+        <div class="load-more-wrap" id="loadMoreWrap" hidden>
+          <button class="btn btn-ghost load-more-btn" id="loadMoreBtn">
+            <span>Show More Volumes</span>
+            <span class="load-more-count" id="loadMoreCount"></span>
+          </button>
+        </div>
+
+        <div class="empty-catalog" id="emptyCatalog" hidden>
+          <div class="empty-icon">✦</div>
+          <h3>No volumes match that exact query</h3>
+          <p>Try clearing your search or exploring another literary curation.</p>
+          <button class="btn btn-primary" id="emptyResetBtn">Show All Volumes</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="spotlight-section" id="spotlight">
+      <div class="container spotlight-inner reveal" id="spotlightContainer"></div>
+    </section>
+
+    <section class="atelier-section" id="atelier">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-kicker">The BookNest Standard</span>
+          <h2 class="section-title">Crafted for Collectors &amp; Deep Readers</h2>
+        </div>
+
+        <div class="atelier-grid">
+          <article class="atelier-card reveal">
+            <div class="atelier-num">01</div>
+            <h3>Archival Packaging</h3>
+            <p>Every order arrives wrapped in acid-free cotton tissue, wax-sealed, and cushioned in bespoke recyclable linen board.</p>
+          </article>
+          <article class="atelier-card reveal" data-delay="100">
+            <div class="atelier-num">02</div>
+            <h3>Small-Press &amp; Foil</h3>
+            <p>We partner directly with independent European and Japanese binderies to bring limited clothbound runs to your shelf.</p>
+          </article>
+          <article class="atelier-card reveal" data-delay="200">
+            <div class="atelier-num">03</div>
+            <h3>Concierge Curation</h3>
+            <p>Looking for a signed first edition or building a private home library? Our literary archivists source titles on request.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="dispatch-section" id="dispatch">
+      <div class="container">
+        <div class="dispatch-card reveal">
+          <div class="dispatch-content">
+            <span class="section-kicker">The Sunday Dispatch</span>
+            <h2>Receive One Quiet Essay &amp; Three Rare Finds Weekly.</h2>
+            <p>Join 28,000 readers. No noise, no flash sales—only thoughtful literary dispatches and early access to numbered editions.</p>
+          </div>
+          <form class="dispatch-form" id="newsletterForm" novalidate>
+            <div class="input-group">
+              <input
+                type="email"
+                id="newsletterEmail"
+                placeholder="your.name@domain.com"
+                required
+                aria-label="Email address"
+              />
+              <button type="submit" class="btn btn-primary">Subscribe</button>
+            </div>
+            <span class="form-note" id="newsletterMessage">Unsubscribe anytime. Archival privacy guaranteed.</span>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-name">BookNest</span>
+        </div>
+        <p>An independent literary sanctuary celebrating slow reading, fine typography, and enduring stories.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Curations</h4>
+        <a href="#curations">Literary Fiction</a>
+        <a href="#curations">Art &amp; Architecture</a>
+        <a href="#curations">Philosophy &amp; Essays</a>
+        <a href="#curations">Collector Editions</a>
+      </div>
+      <div class="footer-col">
+        <h4>Salon</h4>
+        <a href="#spotlight">Book of the Month</a>
+        <a href="#atelier">Archival Craft</a>
+        <a href="#dispatch">Sunday Dispatch</a>
+      </div>
+      <div class="footer-col">
+        <h4>Concierge</h4>
+        <span>hello@booknest.salon</span>
+        <span>Mon–Sat · 9am – 7pm</span>
+        <span>Worldwide Insured Delivery</span>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 BookNest Literary Salon. All rights reserved.</span>
+      <span>Designed with quietude.</span>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="bookModalBackdrop" aria-hidden="true">
+    <div class="book-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalCloseBtn" aria-label="Close modal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M18 6 6 18M6 6l12 12" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <div class="modal-body" id="bookModalBody"></div>
+    </div>
+  </div>
+
+  <div class="drawer-backdrop" id="cartBackdrop" aria-hidden="true"></div>
+  <aside class="side-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Reading Bag">
+    <div class="drawer-header">
+      <div>
+        <h3>Your Reading Bag</h3>
+        <span class="drawer-sub" id="cartDrawerSub">0 volumes selected</span>
+      </div>
+      <button class="icon-btn" id="cartCloseBtn" aria-label="Close reading bag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M18 6 6 18M6 6l12 12" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="shipping-progress-wrap">
+      <div class="shipping-text" id="shippingText">Add $75.00 more for complimentary express shipping</div>
+      <div class="shipping-bar-track">
+        <div class="shipping-bar-fill" id="shippingBarFill" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <div class="drawer-items" id="cartItemsContainer"></div>
+
+    <div class="drawer-footer" id="cartFooter">
+      <form class="promo-form" id="promoForm">
+        <input type="text" id="promoInput" placeholder="Promo code (try BOOKNEST15)" aria-label="Promo code" />
+        <button type="submit" class="btn btn-ghost btn-sm">Apply</button>
+      </form>
+      <div class="summary-rows">
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span id="cartSubtotal">$0.00</span>
+        </div>
+        <div class="summary-row discount-row" id="discountRow" hidden>
+          <span>Promo (<span id="appliedPromoLabel"></span>)</span>
+          <span id="cartDiscount">-$0.00</span>
+        </div>
+        <div class="summary-row total-row">
+          <span>Estimated Total</span>
+          <span id="cartTotal">$0.00</span>
+        </div>
+      </div>
+      <button class="btn btn-primary btn-full" id="checkoutBtn">Proceed to Archival Checkout</button>
+    </div>
+  </aside>
+
+  <div class="drawer-backdrop" id="wishlistBackdrop" aria-hidden="true"></div>
+  <aside class="side-drawer" id="wishlistDrawer" role="dialog" aria-modal="true" aria-label="Saved Volumes">
+    <div class="drawer-header">
+      <div>
+        <h3>Saved Volumes</h3>
+        <span class="drawer-sub" id="wishlistDrawerSub">Your personal reading list</span>
+      </div>
+      <button class="icon-btn" id="wishlistCloseBtn" aria-label="Close saved volumes">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M18 6 6 18M6 6l12 12" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+    <div class="drawer-items" id="wishlistItemsContainer"></div>
+  </aside>
+
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
